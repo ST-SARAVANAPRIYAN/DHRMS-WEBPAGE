@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/DHRMS-WEBPAGE/static/css/main.57b7b22d.css",
+    "main.js": "/DHRMS-WEBPAGE/static/js/main.6986c1f3.js",
+    "static/js/453.630d3d02.chunk.js": "/DHRMS-WEBPAGE/static/js/453.630d3d02.chunk.js",
+    "index.html": "/DHRMS-WEBPAGE/index.html",
+    "main.57b7b22d.css.map": "/DHRMS-WEBPAGE/static/css/main.57b7b22d.css.map",
+    "main.6986c1f3.js.map": "/DHRMS-WEBPAGE/static/js/main.6986c1f3.js.map",
+    "453.630d3d02.chunk.js.map": "/DHRMS-WEBPAGE/static/js/453.630d3d02.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.57b7b22d.css",
+    "static/js/main.6986c1f3.js"
+  ]
+}
