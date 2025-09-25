@@ -1,6 +1,22 @@
-# Getting Started with Create React App
+# DHRMS Documentation Website
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern, interactive React-based documentation website for the Digital Health Record Management System (DHRMS) project.
+
+## 🚀 Features
+
+- **Interactive Design**: Modern UI with smooth animations and transitions
+- **Responsive Layout**: Fully responsive design for desktop, tablet, and mobile  
+- **Dark/Light Mode**: Toggle between dark and light themes
+- **Animated Sections**: Scroll-triggered animations using Framer Motion
+- **Particle Background**: Interactive particle system for enhanced visual appeal
+
+## 🛠️ Technology Stack
+
+- React 18 with TypeScript
+- Tailwind CSS for styling
+- Framer Motion for animations
+- react-tsparticles for background effects
+- Lucide React for icons
 
 ## Available Scripts
 
